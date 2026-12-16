@@ -1,0 +1,9 @@
+$kind: collection
+auth:
+  - id: 8241a60e-ddf5-4481-8e57-b88fd423284d
+    type: apikey
+    name: apikey auth
+    credentials:
+      value: Token {{adminToken}}
+      key: Authorization
+order: 5000

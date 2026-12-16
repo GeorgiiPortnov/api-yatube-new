@@ -1,0 +1,9 @@
+$kind: collection
+auth:
+  - id: ebd6a8c9-0a79-4d75-be07-704316f51a6f
+    type: apikey
+    name: apikey auth
+    credentials:
+      value: "{{auth_secret_0g3l}}"
+      key: Authorization
+order: 4000
